@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Nada — Architecture × Code" width="100%">
+  <img src="./banner.gif" alt="Nada — Architecture × Code" width="100%">
 </p>
 
 ### About me
